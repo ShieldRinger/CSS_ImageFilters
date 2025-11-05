@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tailwind Image Filters: Torres Special</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<style>
+</style>
+<body class="bg-slate-100 text-black font-serif">
+    <div class="text-center mx-auto py-8">
+        <h1 class="text-4xl font-bold">Tailwind CSS Image Filters</h1>
+    </div >
+
+    <section class="py-0 px-10 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 lg:last:col-start-3 gap-5 text-center place-item-center mx-auto">
+
+        <div class=" group p-2 rounded-lg shadow-lg bg-neutral-100 duration-500 hover:scale-102">
+        <div class="group-hover:hidden">
+            <img src="EvilTorres.webp" class="p-4 object-within h-full w-full md:h-full md:w-full lg:h-full lg:w-full">
+        </div>
+        <div class="hidden group-hover:flex">
+            <img src="SmilingTorres.jpg" class="p-4 object-within h-full w-full md:h-full md:w-full lg:h-full lg:w-full">
+        </div>
+        <h2 class="text-2xl font-bold">Normal</h2>
+      </div>
+      
+      <div class="group p-2 rounded-lg shadow-lg bg-zinc-600 duration-500 hover:scale-102">
+        <div class="group-hover:hidden">
+            <img src="EvilTorres.webp" class="p-4 object-within h-full w-full md:h-full md:w-full lg:h-full lg:w-full grayscale">
+        </div>
+        <div class="hidden group-hover:flex">
+            <img src="SmilingTorres.jpg" class="p-4 object-within h-full w-full md:h-full md:w-full lg:h-full lg:w-full grayscale">
+        </div>
+        <h2 class="text-2xl font-bold text-white shadow-lg">Greyscale</h2>
+      </div>
+
+      <div class="group p-2 rounded-lg shadow-lg bg-neutral-100 duration-500 hover:scale-102">
+        <div class="group-hover:hidden">
+            <img src="EvilTorres.webp" class="p-4 object-within h-full w-full md:h-full md:w-full lg:h-full lg:w-full blur-sm">
+        </div>
+        <div class="hidden group-hover:flex">
+            <img src="SmilingTorres.jpg" class="p-4 object-within h-full w-full md:h-full md:w-full lg:h-full lg:w-full blur-xs">
+        </div>
+        <h2 class="text-2xl font-bold">Blur</h2>
+      </div>
+      
+      <div class="group p-2 rounded-lg shadow-lg bg-neutral-300 hover:bg-neutral-100 duration-500 hover:scale-102">
+        <div class="group-hover:hidden">
+            <img src="EvilTorres.webp" class="p-4 object-within h-full w-full md:h-full md:w-full lg:h-full lg:w-full brightness-50">
+        </div>
+        <div class="hidden group-hover:flex">
+            <img src="SmilingTorres.jpg" class="p-4 object-within h-full w-full md:h-full md:w-full lg:h-full lg:w-full brightness-200">
+        </div>
+        <h2 class="text-2xl font-bold">Brightness</h2>
+      </div>
+
+      <div class="group p-2 rounded-lg shadow-lg bg-neutral-100 hover:bg-white duration-500 hover:scale-102">
+        <div class="group-hover:hidden">
+            <img src="EvilTorres.webp" class="p-4 object-within h-full w-full md:h-full md:w-full lg:h-full lg:w-full contrast-200">
+        </div>
+        <div class="hidden group-hover:flex">
+            <img src="SmilingTorres.jpg" class="p-4 object-within h-full w-full md:h-full md:w-full lg:h-full lg:w-full contrast-900">
+        </div>
+        <h2 class="text-2xl font-bold">Contrast</h2>
+      </div>
+
+      <div class="group p-2 rounded-lg shadow-lg bg-amber-100 duration-500 hover:scale-102">
+        <div class="group-hover:hidden">
+            <img src="EvilTorres.webp" class="p-4 object-within h-full w-full md:h-full md:w-full lg:h-full lg:w-full sepia">
+        </div>
+        <div class="hidden group-hover:flex">
+            <img src="SmilingTorres.jpg" class="p-4 object-within h-full w-full md:h-full md:w-full lg:h-full lg:w-full sepia">
+        </div>
+        <h2 class="text-2xl font-bold">Sepia</h2>
+      </div>
+
+      <div class="lg:col-span-3 lg:grid lg:grid-cols-subgrid gap-4 ">
+      <div class="group col-start-2 p-2 rounded-lg shadow-lg bg-purple-100 content-center duration-500 hover:scale-102 hover:bg-purple-300 hover:saturate-100 hover:contrast-100">
+        <div>
+            <video controls controlslist="nodownload nofullscreen noremoteplayback" disablepictureinpicture class="p-4 object-within h-full w-full md:h-full md:w-full lg:h-full lg:w-full saturate-100 contrast-100 hue-rotate-335 brightness-100">
+                <source src="SeiunSkyNoFilter.mp4" type="video/mp4">
+            </video>
+        </div>
+        <div class="group-hover:hidden">
+        <h2 class="text-2xl font-bold">Josh Hutcherson Filter</h2>
+        </div>
+        <div class="hidden group-hover:flex justify-center">
+           <h2 class="text-1x1 italic">Wait, it's not Torres?</h2> 
+        </div>
+      </div>
+
+    </div>
+    </section>
+
+    <footer class="py-6 text-center">
+        <p class="text-x1"><i>"He walked all over with his dirty boots, over the crisp white sheets of my bed that I just made!" ~ Captain Matias Torres</i> | <b>Multimedia Tailwind</b></p>
+    </footer>
+      
+</body>
+</html>
